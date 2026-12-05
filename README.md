@@ -1,13 +1,14 @@
-<!--<img src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Aditya%20Vikram%20Singh%20Banner.png">-->  
-  <h2 style="margin-right: 20px;">Hey there! I'm Anis</h2>
+<h2>Hey there! I'm Anis</h2>
 
 <h3> 👨🏻‍💻 &nbsp;About Me </h3>
 
 - 🤔 &nbsp; Exploring new technologies, building mobile and web applications, and solving industrial problems through software.
-- 🎓 &nbsp; Master’s degree in Networks and Distributed Systems, Bachelor’s degree in Information Technology.
-- 💼 &nbsp; Currently working as a Software Engineer at Dzexpert, developing apps and systems for industrial use.
+- 🎓 &nbsp; Master’s degree in Distributed Systems and Networks and Bachelor’s degree in Information Technology, both from Constantine 2 University – Abdelhamid Mehri.
+- 💼 &nbsp; Currently working as a Software Engineer at DzExpert, developing apps and systems for industrial use.
 - 🌱 &nbsp; Learning more about Cloud Engineering, Distributed Systems Architecture, and Artificial Intelligence.
-- ✍️ &nbsp; Passionate about Graphic Design and actively involved in volunteering for tech.
+- 📄 &nbsp; Co-author of a research paper on sentiment classification with BERT ([ISPR 2025, Springer](https://link.springer.com/chapter/10.1007/978-3-032-21585-7_24)).
+- ✍️ &nbsp; Passionate about Graphic Design, and a volunteer for tech communities: designer and developer with GDG Constantine and Midev Club.
+- 🗣 &nbsp; I speak Arabic, French and English.
 
 <h3> 🛠 &nbsp;Tech Stack</h3>
 
@@ -15,6 +16,8 @@
   ![Dart](https://img.shields.io/badge/-Dart-333333?style=flat&logo=dart)
   ![Flutter](https://img.shields.io/badge/-Flutter-333333?style=flat&logo=flutter)
   ![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=python)
+  ![Django](https://img.shields.io/badge/-Django-333333?style=flat&logo=django)
+  ![Odoo](https://img.shields.io/badge/-Odoo-333333?style=flat&logo=odoo)
   ![Java](https://img.shields.io/badge/-Java-333333?style=flat&logo=Java&logoColor=007396)
   ![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript)
   ![TensorFlow](https://img.shields.io/badge/-TensorFlow-333333?style=flat&logo=tensorflow)
@@ -54,19 +57,11 @@
   ![Photoshop](https://img.shields.io/badge/-Photoshop-333333?style=flat&logo=adobe-photoshop)
   ![Figma](https://img.shields.io/badge/-Figma-333333?style=flat&logo=figma)
 
-<!--<br/>
-<a href="https://github.com/AVS1508">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=AVS1508&theme=buefy&show_icons=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AVS1508&theme=buefy&layout=compact" />
-</a>
-<br/>
--->
 <h3> 🤝🏻 &nbsp;Connect with Me </h3>
 
 <p align="center">
-<a href="https://www.zouaghi.dev/" taget="_blank"><img alt="Website" src="https://img.shields.io/badge/Website-www.zouaghi.dev-blue?style=flat-square&logo=google-chrome"></a>
+<a href="https://zouaghi.dev/"><img alt="Website" src="https://img.shields.io/badge/Website-zouaghi.dev-blue?style=flat-square&logo=google-chrome"></a>
 <a href="https://www.linkedin.com/in/anis-zouaghi/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Anis%20Zouaghi-blue?style=flat-square&logo=linkedin"></a>
-<!-- <a href="https://www.instagram.com/adityavs_/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-adityavs__-blue?style=flat-square&logo=instagram"></a>-->
 <a href="mailto:anis@zouaghi.dev"><img alt="Email" src="https://img.shields.io/badge/Email-anis@zouaghi.dev-blue?style=flat-square&logo=gmail"></a>
 </p>
 
